@@ -1,0 +1,484 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2026.2" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>fraudTrain.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_1" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="trans_date_trans_time" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="cc_num" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="merchant" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="category" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="amt" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="first" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="last" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="gender" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="street" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="city" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="state" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="zip" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="lat" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="long" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="city_pop" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="job" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="dob" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="trans_num" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="unix_time" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="merch_lat" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="merch_long" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+            <Field name="is_fraud" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTrain.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileInput.DbFileInput">
+        <Position x="54" y="138" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Passwords />
+          <File OutputFileName="" RecordLimit="" SearchSubDirs="False" FileFormat="0">C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv</File>
+          <FormatSpecificOptions>
+            <CodePage>28591</CodePage>
+            <Delimeter>,</Delimeter>
+            <IgnoreErrors>False</IgnoreErrors>
+            <FieldLen>254</FieldLen>
+            <AllowShareWrite>False</AllowShareWrite>
+            <HeaderRow>True</HeaderRow>
+            <IgnoreQuotes>DoubleQuotes</IgnoreQuotes>
+            <ImportLine>1</ImportLine>
+          </FormatSpecificOptions>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>fraudTest.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_1" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="trans_date_trans_time" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="cc_num" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="merchant" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="category" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="amt" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="first" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="last" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="gender" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="street" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="city" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="state" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="zip" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="lat" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="long" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="city_pop" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="job" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="dob" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="trans_num" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="unix_time" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="merch_lat" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="merch_long" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+            <Field name="is_fraud" size="254" source="File: C:\Users\TheKn\OneDrive\Desktop\archive\fraudTest.csv" type="V_String" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileInput" />
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="174" y="90" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="5">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="186" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Field_1" selected="False" />
+            <SelectField field="amt" selected="True" type="Double" size="8" />
+            <SelectField field="lat" selected="True" type="Double" size="8" />
+            <SelectField field="long" selected="True" type="Double" size="8" />
+            <SelectField field="city_pop" selected="True" type="Int32" size="4" />
+            <SelectField field="merch_lat" selected="True" type="Double" size="8" />
+            <SelectField field="merch_long" selected="True" type="Double" size="8" />
+            <SelectField field="is_fraud" selected="True" type="Double" size="8" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="8">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="270" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>trans_date_trans_time</InputFieldName>
+          <Language>English</Language>
+          <Format>yyyy-MM-dd HH:mm:ss</Format>
+          <OutputFieldName>trans_datetime</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert trans_date_trans_time From:
+Custom</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="9">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DateTime.DateTime">
+        <Position x="390" y="174" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <IsFrom value="False" />
+          <InputFieldName>dob</InputFieldName>
+          <Language>English</Language>
+          <Format>yyyy-MM-dd</Format>
+          <OutputFieldName>dob_date</OutputFieldName>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>Convert dob From:
+yyyy-MM-dd</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDateTime" />
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+        <Position x="318" y="18" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FormulaFields>
+            <FormulaField expression="DateTimeDiff([trans_datetime], [dob_date], &quot;years&quot;)" field="customer_age" size="4" type="Int32" enabled="true" />
+            <FormulaField expression="DateTimeHour([trans_datetime])" field="trans_hour" size="4" type="Int32" enabled="true" />
+            <FormulaField expression="DateTimeMonth([trans_datetime])" field="trans_month" size="4" type="Int32" enabled="true" />
+            <FormulaField expression="IF [amt] &lt; 50 THEN &quot;Under 50&quot;&#xA;ELSEIF [amt] &lt; 200 THEN &quot;50-200&quot;&#xA;ELSEIF [amt] &lt; 1000 THEN &quot;200-1000&quot;&#xA;ELSE &quot;1000+&quot;&#xA;ENDIF" field="amt_band" size="20" type="V_String" enabled="true" />
+          </FormulaFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>customer_age = DateTimeDiff([trans_datetime], [dob_date], "years")
+trans_hour = ...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+    </Node>
+    <Node ToolID="11">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.CreatePoints.CreatePoints">
+        <Position x="474" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields fieldX="long" fieldY="lat" />
+          <Mode>Double</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxCreatePoints" />
+    </Node>
+    <Node ToolID="14">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="546" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Centroid" selected="True" rename="customer_point" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.CreatePoints.CreatePoints">
+        <Position x="618" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields fieldX="merch_long" fieldY="merch_lat" />
+          <Mode>Double</Mode>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxCreatePoints" />
+    </Node>
+    <Node ToolID="16">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="690" y="126" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="Centroid" selected="True" rename="merchant_point" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="17">
+      <GuiSettings Plugin="AlteryxSpatialPluginsGui.Distance.Distance">
+        <Position x="786" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OutputDistance value="True" />
+          <ReturnNearest value="False" />
+          <DistToInsideEdge value="False" />
+          <OutputDriveTimeAndDistance value="False" />
+          <SpatialObjSource>customer_point</SpatialObjSource>
+          <SpatialObjDest>merchant_point</SpatialObjDest>
+          <DriveTimeDataSet>Latest</DriveTimeDataSet>
+          <AllowReverseRoute value="True" />
+          <MaxDriveTime value="30" />
+          <DriveDistanceOnly value="False" />
+          <OutputCardinalDirection value="True" />
+          <OutputDirectionDegrees value="False" />
+          <IsMetric value="True" />
+          <OutputUnits>Kilometers</OutputUnits>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxSpatialPluginsEngine.dll" EngineDllEntryPoint="AlteryxDistance" />
+    </Node>
+    <Node ToolID="18">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+        <Position x="870" y="114" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <OrderChanged value="False" />
+          <CommaDecimal value="False" />
+          <SelectFields>
+            <SelectField field="trans_date_trans_time" selected="False" />
+            <SelectField field="dob" selected="False" />
+            <SelectField field="unix_time" selected="False" />
+            <SelectField field="customer_point" selected="False" />
+            <SelectField field="merchant_point" selected="False" />
+            <SelectField field="*Unknown" selected="True" />
+          </SelectFields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+    </Node>
+    <Node ToolID="19">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.DbFileOutput.DbFileOutput">
+        <Position x="954" y="54" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <File MaxRecords="" FileFormat="0">C:\Users\TheKn\OneDrive\Desktop\archive\ccf_clean.csv</File>
+          <Passwords />
+          <Disable>False</Disable>
+          <FormatSpecificOptions>
+            <LineEndStyle>CRLF</LineEndStyle>
+            <Delimeter>,</Delimeter>
+            <ForceQuotes>False</ForceQuotes>
+            <HeaderRow>True</HeaderRow>
+            <CodePage>28591</CodePage>
+            <WriteBOM>True</WriteBOM>
+            <SuppressBlankFile>False</SuppressBlankFile>
+          </FormatSpecificOptions>
+          <MultiFile value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>ccf_clean.csv</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDbFileOutput" />
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection name="#2">
+      <Origin ToolID="1" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="10" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="10" Connection="Output" />
+      <Destination ToolID="11" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="14" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="15" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="15" Connection="Output" />
+      <Destination ToolID="16" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="16" Connection="Output" />
+      <Destination ToolID="17" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="17" Connection="Output" />
+      <Destination ToolID="18" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="18" Connection="Output" />
+      <Destination ToolID="19" Connection="Input" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>task 1</Name>
+      <Description />
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author />
+      <Company />
+      <Copyright />
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="bd295a85-9ef7-416f-8531-4e9bcb859e61" />
+      <Telemetry>
+        <PreviousWorkflowId value="63c525a7-ff05-4382-99ee-07e63d4424db" />
+        <OriginWorkflowId value="63c525a7-ff05-4382-99ee-07e63d4424db" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
