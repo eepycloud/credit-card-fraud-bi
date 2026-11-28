@@ -26,7 +26,7 @@ The raw CSVs are too large for the repo. Download them and place them in a local
 - Calculated the distance between cardholder and merchant locations
 - Exported a clean dataset (`ccf_clean.csv`) as the dashboard source
 
-![Alteryx workflow](Screenshots/workflow.png)
+![Alteryx workflow](Screenshots/alteryx_flow.png)
 
 ## Dashboard (Tableau)
 
